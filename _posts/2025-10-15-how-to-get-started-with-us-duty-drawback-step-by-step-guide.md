@@ -1,14 +1,15 @@
 ---
 layout: post
-title: "How to Get Started with Duty Drawback in the U.S."
-description: "Learn how U.S. businesses can reclaim up to 99% of import duties through the Duty Drawback program. Discover types, steps, and how Trade Duty Refund simplifies your refund process."
+title: "How to Start with US Duty Drawback: Step-by-Step Guide"
+description: "A step-by-step guide to US duty drawback: the three types of claims, the four steps, the documents you need and how long refunds take."
 categories: [TDR, us, duty drawback, e-commerce]
 image: assets/images/20251015-1.webp
 comments: false
 author: TDR
+last_modified_at: 2026-11-30
 ---
 
-> If your business imports goods into the United States, you might be leaving money on the table. The **U.S. Duty Drawback program** allows companies to reclaim up to **99% of import duties, taxes, and fees** on goods that are later exported, destroyed, or returned. Whether you’re an eCommerce brand managing returns or a manufacturer exporting finished goods, Duty Drawback is a smart way to **improve cash flow and reduce return costs**.
+> If your business imports goods into the United States, you might be leaving money on the table. The **U.S. Duty Drawback program** allows companies to reclaim up to **99% of import duties and fees** on goods that are later exported or destroyed. Whether you’re an eCommerce brand managing returns or a manufacturer exporting finished goods, Duty Drawback is a smart way to **improve cash flow and reduce return costs**.
 
 In this comprehensive guide, you’ll learn everything you need to know to start benefiting from **U.S. Duty Drawback** — including how the program works, what types of claims you can file, and how [**Trade Duty Refund**](https://tradedutyrefund.com?utm_source=Blog&utm_medium=Post&utm_campaign=20251015Article) can make the process fast, compliant, and profitable.
 
@@ -16,9 +17,11 @@ In this comprehensive guide, you’ll learn everything you need to know to start
 
 ## What Is U.S. Duty Drawback?
 
-**Duty Drawback** is a long-standing customs refund program administered by **U.S. Customs and Border Protection (CBP)**. It allows importers and exporters to recover duties, taxes, and fees paid on imported merchandise that is subsequently exported or destroyed.  
+**Duty Drawback** is a long-standing customs refund program administered by **U.S. Customs and Border Protection (CBP)**. See our page on [US duty drawback](https://tradedutyrefund.com/TDR-Duty-Drawback-in-the-US.html) for how TDR handles claims. It allows importers and exporters to recover duties and fees paid on imported merchandise that is subsequently exported or destroyed.  
 
 Many companies are unaware that they qualify for these refunds — or assume the process is too complex. In reality, with the right documentation and guidance, the savings can be significant. For some businesses, drawback refunds can represent **a 2–5% improvement in gross margins**.
+
+Drawback covers goods that were **imported and later leave the country**. US-made goods that were exported and come back are a different case: American Goods Returned applies only to goods made in the US. See our page on [American Goods Returned](https://tradedutyrefund.com/TDR-american-goods-returned-AGR.html).
 
 ### Why Duty Drawback Matters
 
@@ -82,13 +85,13 @@ Your data is validated by our drawback analytics team. Using **customized softwa
 
 ### Step 4 – Receive Your Refund
 
-With **Accelerated Payment Privilege**, approved companies can receive a **refund check of up to 99% of duties within 30 days** of claim submission. It’s one of the fastest ways to recover cash from your supply chain.
+CBP processes drawback claims in 3 to 12 months on average. With **Accelerated Payment Privilege**, trusted filers can reduce this to 4 to 8 weeks. These timeframes are based on observation and are not a commitment from customs.
 
 ---
 
 ## Why Choose [TDR](https://tradedutyrefund.com?utm_source=Blog&utm_medium=Post&utm_campaign=20251015Article)
 
-TDR is built around one principle — **make duty recovery simple and global**. Through a single setup, we enable refunds across the **U.S., U.K., and E.U.**, eliminating the need for multiple local contracts or systems.
+TDR is built around one principle — **make duty recovery simple and global**. Through a single setup, we enable refunds across the **U.S., U.K., and E.U.**, eliminating the need for multiple local contracts or systems. See our pages on [UK duty refund](https://tradedutyrefund.com/TDR-Duty-Drawback-in-the-UK.html) and [EU duty refund](https://tradedutyrefund.com/TDR-Duty-Drawback-in-the-EU.html).
 
 ### Key Benefits of Working with TDR
 
@@ -146,7 +149,7 @@ For additional assistance, reach out anytime at
 ## Common Questions About Duty Drawback
 
 ### How long does the process take?
-With Accelerated Payment status, refunds can be issued within **30 days** of claim submission.
+CBP processes claims in **3 to 12 months** on average, and **4 to 8 weeks** for trusted filers with Accelerated Payment. This is based on observation and is not a commitment from customs.
 
 ### Can I claim drawback on past shipments?
 Yes. You can typically claim for shipments made within the **last five years**, provided you have proper documentation.
@@ -161,7 +164,7 @@ No. Drawback is a **customs refund**, not a tax credit, meaning it directly reco
 
 ## Conclusion
 
-Duty Drawback is one of the most effective — yet underutilized — ways for U.S. businesses to **reclaim working capital and improve profit margins**. Whether you handle returns, exports, or manufacturing, this program lets you turn import costs into cash recovery.
+Duty Drawback is one of the most effective — yet underutilized — ways for U.S. businesses to **reclaim working capital and improve profit margins**. Whether you handle returns, exports, or manufacturing, this program lets you turn import costs into cash recovery. If your customers return orders across borders, read our guide to [cross-border eCommerce returns](https://tradedutyrefund.com/TDR-cross-border-ecommerce-returns.html).
 
 With **Trade Duty Refund**, you get an end-to-end partner who manages compliance, paperwork, and submission — so you can focus on your business, not bureaucracy.
 
