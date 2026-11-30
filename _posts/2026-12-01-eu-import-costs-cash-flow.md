@@ -9,11 +9,11 @@ author: TDR
 last_modified_at: 2026-12-01
 ---
 
-> Every order sold into the EU ties up cash before the customer has kept the goods. Duties and VAT are paid at import, and since 2026 two fixed charges have been added: a €3 duty and a €2 handling fee per item. Some of that cash can come back, and some cannot. This guide shows which is which, so finance teams can plan for it.
+> Every order sold into the EU ties up cash before the customer has kept the goods. Duties are paid at import, and so is VAT unless the country allows deferred payment. Since 2026 two fixed charges have been added: a €3 duty and a €2 handling fee per item. Some of that cash can come back, and some cannot. This guide shows which is which, so finance teams can plan for it.
 
 ## Key takeaways
 
-- Duties and VAT are paid up front, so every cross-border order ties up cash until the sale is complete.
+- Duties are paid up front, and so is VAT unless the country allows deferred payment, so every cross-border order ties up cash until the sale is complete.
 - The €3 duty and the €2 handling fee cannot be recovered. The €2 fee is non-refundable, and the €3 duty cannot be recovered, at least until July 2028.
 - Duty and VAT paid on goods that are later returned or re-exported can be recovered: in the EU, 100% of duties and VAT can be recovered on eligible goods.
 - The two new charges are counted per item. Plan for them in your pricing and margin models, and estimate them per order with our calculator.
@@ -36,14 +36,14 @@ International shipping, customs clearance and brokerage come on top of these.
 
 **The €2 handling fee.** It is payable by the debtor together with the customs duty. In practice, the debtor is typically the IOSS user or the indirect customs representative acting as declarant. It applies to goods sold under distance sales arrangements regardless of their value, so it also applies to orders above €150. The fee forms part of the taxable amount for VAT, so VAT applies to it, except in the specified circumstances in which the IOSS is used. It remains payable even if the goods are not released for free circulation or the declaration is invalidated. From 1 July 2028, a reduced fee will apply to goods released from customs warehouses used for distance sales. The amount will be set in a separate act.
 
-**What counts as an item.** Items are counted by tariff classification (HS code), not by quantity. Five T-shirts count as one item only if they all have exactly the same HS code. T-shirts with different HS codes count separately, and a T-shirt and a watch count as two items.
+**What counts as an item.** Items are counted by tariff classification (HS code), not by quantity. Five T-shirts count as one item only if they all have exactly the same HS code and the same country of origin: the same HS code with a different country of origin goes on a separate line of the import declaration. T-shirts with different HS codes count separately, and a T-shirt and a watch count as two items.
 
 ## What can come back, and what cannot
 
 | Cost | Paid when | Can it be recovered? |
 |---|---|---|
 | **Import duty** | At import | Yes, on goods that are later returned or re-exported, through duty drawback. Goods that were exported and come back can avoid duty a second time through Returned Goods Relief |
-| **Import VAT** | At import | Yes, in the EU, through duty drawback on eligible goods |
+| **Import VAT** | At import, unless the country allows deferred payment | Yes, in the EU, through duty drawback on eligible goods, or, for goods that come back, through the returned goods declaration (the VAT treatment depends on the Member State) |
 | **€3 duty** | At import | No, at least until July 2028 |
 | **€2 handling fee** | At import | No, the fee is non-refundable |
 | **Return shipping and handling** | When the customer returns | No, duty drawback recovers customs costs, not shipping |
@@ -68,7 +68,7 @@ You can run your own order profile in our [EU import regulations cost-impact too
 
 For duty and VAT that can be recovered, the timing matters as much as the amount.
 
-1. **At import:** you pay duty and VAT. The cash leaves your account.
+1. **At import:** you pay duty and, unless your country allows deferred payment, VAT. The cash leaves your account.
 2. **The claim:** it must be filed within three months after importation, so the records need to be ready early.
 3. **The refund:** EU customs authorities process claims in three to five months on average. This is based on observation and is not a commitment from customs.
 
@@ -83,7 +83,7 @@ For goods that come back, relief applies only if they return in the same state: 
 ## Five steps for finance teams
 
 1. **Map your flows.** Which orders are €150 or less, which are above, and where do returns go?
-2. **Count items per order.** Count distinct HS codes, then estimate the €3 duty and the €2 fee with the [calculator](https://tradedutyrefund.com/eu-2026-import-regulations-cost-impact-tool.html?utm_source=Blog&utm_medium=eu-import-costs-cash-flow&utm_campaign=20261201).
+2. **Count items per order.** Count distinct items (HS code and country of origin), then estimate the €3 duty and the €2 fee with the [calculator](https://tradedutyrefund.com/eu-2026-import-regulations-cost-impact-tool.html?utm_source=Blog&utm_medium=eu-import-costs-cash-flow&utm_campaign=20261201).
 3. **Put the fixed charges in your pricing.** They cannot be recovered. VAT applies to the €2 fee.
 4. **Measure what comes back.** Track the duty and VAT paid on goods that were returned or re-exported.
 5. **Claim inside the deadlines, with item-level records.** Match each return to its import. Product identifiers, mandatory on EU customs declarations for distance sales of €150 or less since 1 November 2026, help identify exactly which items are being returned and provide a source for the refund. See [what the product identifier requirement means for eCommerce brands](https://blog.tradedutyrefund.com/eu-customs-reform-2026-the-new-product-identifier-requirement-every-non-eu-ecommerce-brand-must-prepare-for/).
