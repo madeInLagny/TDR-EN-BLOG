@@ -9,7 +9,7 @@ Pictures must be 3:2 (ex 750x500)
 
 ## Process
 ### Run the blog locally
-
+""
 ```
 bundle exec jekyll serve --watch
 ```
