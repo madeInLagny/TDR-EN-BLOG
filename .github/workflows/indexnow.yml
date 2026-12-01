@@ -1,0 +1,33 @@
+name: Submit changed pages to IndexNow
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "_posts/**"
+      - "_pages/**"
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Submit changed pages
+        env:
+          BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
+        run: |
+          if [[ "$BEFORE" =~ ^0{40}$ ]]; then
+            git ls-tree -r --name-only "$SHA" -- _posts _pages
+          else
+            git diff --name-only --diff-filter=AM "$BEFORE" "$SHA" -- _posts _pages
+          fi | bundle exec ruby scripts/submit-indexnow.rb
