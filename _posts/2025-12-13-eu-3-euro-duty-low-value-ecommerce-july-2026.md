@@ -1,84 +1,133 @@
 ---
 layout: post
-title: EU Introduces €3 Customs Duty on Low-Value E-Commerce Parcels
-description: The EU Commission announces a new €3 customs duty per item on e-commerce parcels under €150 starting July 2026, aiming to curb cheap imports and enhance customs controls for fairer trade.
-categories: [ TDR, eu, e-commerce, vat, duty-free returns ]
+title: "EU €3 Duty and €2 Handling Fee on Low-Value Parcels"
+description: "The EU applies a €3 duty (€150 or less, until July 2028) and a €2 handling fee per item since November 2026. What they cost, and what cannot be recovered."
+categories: [TDR, eu, e-commerce, vat, duty drawback, duty-free returns]
 image: assets/images/20251213-1.webp
 comments: false
 author: TDR
+last_modified_at: 2026-12-04
+redirect_from:
+  - /2026-07-01-eus-new-euro3-flat-fee-on-low-value-imports/
 ---
 
-> The EU Member States introduce a €3 customs duty per item on e-commerce parcels valued below €150, effective from July 2026.
+> Since 1 July 2026, the EU applies a €3 customs duty per item to distance sales of €150 or less. Since 1 November 2026, it also applies a €2 Union handling fee per item to distance sales of any value. Both are paid by the declarant, and neither can be recovered. This guide explains how they are calculated, what they cost, and how to plan for them.
 
-This policy shift marks a significant change in how the EU handles low-value imports, primarily targeting platforms like Temu, Shein, and AliExpress that have flooded the market with inexpensive goods. Previously, parcels under €150 enjoyed duty-free entry, leading to an explosion in non-EU imports—over 5 billion such parcels arrived in 2024 alone. The new flat €3 fee per item simplifies customs processing while generating revenue and discouraging ultra-cheap shipments that often evade proper scrutiny.
+*Updated 1 December 2026. This article, first published in December 2025 as an announcement, now covers the two charges in force. It replaces our earlier article "EU's New €3 Flat Fee on Low-Value Imports".*
 
-## Policy Background
+## Key takeaways
 
-EU policymakers have long grappled with the de minimis threshold, a rule allowing low-value goods to bypass duties and VAT collection. This loophole, intended for minor personal imports, exploded with e-commerce growth, creating unfair competition for European businesses burdened by higher costs. Member States unanimously approved the change, aligning with broader efforts to reinforce customs controls amid rising concerns over product safety, counterfeits, and environmental impacts from mass shipping.
+- The €3 duty applies per item to consignments of €150 or less, from 1 July 2026 to 1 July 2028, whatever the VAT scheme.
+- The €2 handling fee applies per item to distance sales of any value, since 1 November 2026. VAT applies to it, except in specified circumstances in which the IOSS is used.
+- Neither can be recovered. The €3 duty cannot be recovered, at least until July 2028, and the €2 fee is non-refundable.
+- An item is counted by HS code and country of origin, not by quantity.
 
-The announcement reflects mounting pressure from EU retailers and manufacturers who argue that Chinese platforms undercut local markets with subsidized, low-quality products. Statistics show non-EU low-value imports surged 25% year-over-year, overwhelming customs resources and contributing to job losses in textiles and consumer goods sectors. By imposing the €3 duty, the EU aims to level the playing field without fully eliminating access to affordable imports.
+## What changed
 
-## Key Details of the €3 Duty
+Until 30 June 2026, consignments of €150 or less entered the EU free of customs duty. Two measures replaced that exemption:
 
-The duty applies strictly to parcels valued below €150, charged at a flat €3 per import declaration line regardless of origin or contents. Implementation starts in July 2026, giving businesses time to adjust supply chains and platforms to update systems. Importantly, this complements the upcoming EU Customs Data Hub rollout, which will digitize declarations for better tracking.
+1. **The €3 duty**, a temporary flat duty that applies until 1 July 2028.
+2. **The €2 Union handling fee**, introduced by Commission Delegated Regulation (EU) 2026/2152, which has no end date.
 
-Exemptions remain for genuine gifts or personal effects, but commercial shipments must comply. Platforms face new reporting obligations, potentially passing costs to consumers via higher prices. For context, a €10 Temu gadget could see a 30% effective increase, nudging shoppers toward EU alternatives.
-
+Product identifiers are also mandatory on EU customs declarations for distance sales of imported goods with an intrinsic value of €150 or less since 1 November 2026.
 
 <a href="https://tradedutyrefund.com/?utm_source=Blog&utm_medium=CallOutMitigation&utm_campaign=20251213"><img src="../assets/images/CallOut/Mitigate.webp" alt="TDR CallOut" style="border-radius:1%"></a>
 
-## Implications for E-Commerce Businesses
+## The €3 duty
 
-Sellers on platforms like Shein will need to recalibrate pricing strategies, as the duty erodes their low-price advantage. Larger retailers may absorb some costs to retain customers, but small EU-based operations stand to benefit from reduced dumping. Logistics providers anticipate a drop in parcel volumes, easing congestion at key ports like Rotterdam and Antwerp.
+- **Scope:** goods sold under distance sales arrangements, in consignments of €150 or less, whatever the VAT scheme (IOSS, special arrangements or standard VAT).
+- **Period:** from 1 July 2026 to 1 July 2028. After that date, standard tariffs apply, when the EU Customs Data Hub is due to be launched.
+- **Exclusions:** goods under a preferential trade agreement or a Customs Union measure may be excluded, but only if VAT is not collected through the IOSS and the goods are declared under the H1 procedure.
+- **Who pays:** the declarant, typically the seller, the importer or their indirect customs representative. It is not a tax on the consumer.
+- **Recovery:** the €3 duty cannot be recovered, at least until July 2028.
 
-Duty drawback schemes could gain traction, allowing exporters to reclaim duties on re-imported goods, though this adds administrative burden. For B2C sellers, transparent communication about price hikes will be crucial to maintain trust. Early adopters of EU warehousing might sidestep issues entirely.
+## The €2 handling fee
 
-## Impact on Consumers and VAT
+- **Scope:** goods sold under distance sales arrangements and released for free circulation, regardless of their value. It applies to consignments of €150 or less and to those above €150.
+- **Basis:** it is calculated on the same basis as the €3 duty, per customs declaration line item.
+- **Who pays:** the debtor, together with the customs duty. In practice, the debtor is typically the IOSS user or the indirect customs representative acting as declarant.
+- **VAT:** the fee forms part of the taxable amount for VAT, so VAT applies to it, except in the specified circumstances in which the IOSS is used.
+- **Refund:** it remains payable even if the goods are not released for free circulation or the declaration is invalidated. It is non-refundable.
+- **From 1 July 2028:** a reduced fee will apply to goods released from customs warehouses used for distance sales. The amount will be set in a separate act.
 
-Shoppers accustomed to €1-€5 bargains face sticker shock, with total costs rising 20-50% on small orders. However, proponents argue this promotes sustainable consumption, reducing carbon footprints from frequent small shipments. VAT on low-value imports persists, now easier to enforce alongside the duty.
+## How items are counted
 
-In the UK, post-Brexit rules mirror this trend with similar thresholds, potentially harmonizing cross-Channel trade. US comparisons show higher duties already in place, suggesting the EU move aligns with global norms. Consumers may shift to domestic platforms like Zalando or Amazon EU for faster, duty-free delivery.
+Both charges are calculated per item. An item is counted by tariff classification (HS code) and country of origin, not by quantity. The same HS code with a different country of origin goes on a separate line of the import declaration.
 
-## Broader EU Customs Reforms
+| Order | €3 duty | €2 fee | Fixed charges |
+|---|---|---|---|
+| 5 T-shirts, same HS code, same origin | €3 | €2 | **€5** |
+| 1 T-shirt and 1 watch | €6 | €4 | **€10** |
+| 100 phone cases, same HS code, same origin | €3 | €2 | **€5** |
+| 2 T-shirts with the same HS code, from two countries of origin | €6 | €4 | **€10** |
+| 30 items with different HS codes | €90 | €60 | **€150** |
+| 3 items, order above €150 | none | €6 | **€6**, plus standard duties |
 
-This duty forms part of the EU's ongoing customs reform, including AI-driven risk assessments and the €2 billion Customs Data Hub. Recent reports highlight counterfeits in low-value parcels, justifying stricter controls—China-origin goods dominate seizures at 65%.
+The figures are before VAT. VAT applies to the €2 fee. Multiply these amounts by thousands of orders a month and the effect on margins becomes clear.
 
-Experts predict revenue gains of €1-2 billion annually, funding further digitalization. Challenges include enforcement in peak seasons and appeals from affected platforms. Overall, the policy signals a tougher stance on e-commerce globalization.
+## Key dates
 
-## Expert Commentary from TDR
+| Date | What happens |
+|---|---|
+| 1 July 2026 | The €3 duty starts. Product identifiers become voluntary |
+| 1 November 2026 | The €2 handling fee starts. Product identifiers become mandatory for distance sales of €150 or less |
+| 21 September 2027 | The new Union Customs Code (Regulation (EU) 2026/2108) applies |
+| 1 July 2028 | The EU Customs Data Hub is due to launch. The €3 duty is replaced by standard tariffs, and a reduced handling fee applies to goods released from customs warehouses used for distance sales |
 
-At TDR, we view this as a win for compliant traders. The €3 duty closes a glaring loophole exploited by non-EU giants, restoring competitiveness to European SMEs. Businesses should audit supply chains now, exploring duty-free returns optimization and localized fulfillment.
+## What this means for your margins and cash
 
-- **Immediate Action Steps**:
-    - Review parcel values and consolidate shipments to minimize per-item fees.
-    - Integrate with EU's new ICS2 system for pre-arrival declarations.
-    - Consider VAT registration in low-tax EU states for B2C sales.
-    - Plan for [duty mitigation strategies](https://tradedutyrefund.com/?utm_source=Blog&utm_medium=Article&utm_campaign=20251213) like duty refund, optimised product classification or use of bonded warehouse.
+The two charges are paid by the declarant, so for a B2C eCommerce brand acting as its own importer, the cost falls on the business, not on the consumer. They are paid at import, before the customer has kept the goods, and they cannot be recovered.
 
-- **Long-Term Strategies**:
-    - Consider manufacturing in EU for duty avoidance.
-    - Leverage AI tools for dynamic pricing post-duty.
-    - Monitor US-EU trade talks, as reciprocal rules could emerge.
+What can be recovered is different: the duty and VAT paid on goods that are later returned or re-exported. In the EU, 100% of duties and VAT can be recovered on eligible goods, and goods that were exported and come back can avoid duty a second time through Returned Goods Relief. Read our guide to [EU import costs and cash flow](https://blog.tradedutyrefund.com/eu-import-costs-cash-flow/), our page on [cross-border eCommerce returns](https://tradedutyrefund.com/TDR-cross-border-ecommerce-returns.html) and our page on [EU duty refund](https://tradedutyrefund.com/TDR-Duty-Drawback-in-the-EU.html).
 
+## Five steps for importers
 
-## Challenges and Criticisms
+1. **Count your items per order.** Count distinct items by HS code and country of origin. Our [EU import cost calculator](https://tradedutyrefund.com/eu-2026-import-regulations-cost-impact-tool.html?utm_source=Blog&utm_medium=euro3-guide&utm_campaign=20261201) estimates the fixed charges per order.
+2. **Check your declarations.** HS codes and country of origin decide how many lines, and therefore how many charges, an order carries. Errors change the cost and can lead to penalties.
+3. **Put both charges in your pricing.** Decide whether to absorb them or pass them on in your prices, knowing that VAT applies to the €2 fee.
+4. **Prepare your product data.** Product identifiers are mandatory since 1 November 2026. See [what the product identifier requirement means for eCommerce brands](https://blog.tradedutyrefund.com/eu-customs-reform-2026-the-new-product-identifier-requirement-every-non-eu-ecommerce-brand-must-prepare-for/).
+5. **Track what comes back.** Measure the duty and VAT paid on goods that are returned or re-exported, and claim them within the deadlines.
 
-Critics, including consumer groups, decry higher prices amid inflation, estimating an extra €500 million annual hit to EU households. Platforms argue it stifles innovation and access to budget fashion/tech. Enforcement gaps persist, with 10-15% of parcels still slipping through undeclared.
+## Apparel, sporting goods and luxury
 
-Environmentally, fewer parcels mean less air freight pollution, aligning with Green Deal goals. Politically, unanimous Member State support underscores consensus on protecting the single market. Future tweaks may include tiered duties or origin-based exemptions.
+Orders in these sectors often mix several tariff classifications, such as shirts, shoes and accessories. Each distinct HS code and country of origin is an item, so a mixed basket carries several charges. Returns matter too: goods that were worn or tried on cannot qualify for Returned Goods Relief.
 
-## Global Context and Comparisons
+## Frequently asked questions
 
-China, source of 65% of seized counterfeits, faces indirect pressure to improve standards. India's similar issues rank it second in EU IP concerns, hinting at targeted diplomacy. The US ended its de minimis for China in 2025, collecting $1.5B extra duties.
+### Is the €3 duty charged per parcel?
 
-ASEAN nations via ARISE+ programs receive EU aid for better IP enforcement, potentially reducing low-value floods. For UK firms post-Brexit, alignment offers opportunities in joint platforms. Globally, this trends toward closing e-commerce loopholes.
+No. It is charged per item, which means per tariff classification and country of origin, not per parcel and not per unit.
 
-## Preparing for Compliance
+### Do the charges apply to orders above €150?
 
-E-commerce operators must train on new rules, budgeting 5-10% logistics cost hikes. Tools like TDR's duty calculators help simulate impacts. Partnerships with compliant couriers like DHL ensure smooth transitions.
+The €2 handling fee does, because it applies to distance sales of any value. The €3 duty applies only to consignments of €150 or less.
 
-In summary—wait, no summaries—the EU's €3 duty reshapes low-value imports, balancing trade fairness with consumer access. Track updates via official channels as details firm up. TDR stands ready to guide through this evolution.
+### Is the €2 handling fee refundable?
 
-**Official Statement from the European Commission**: [EU introduces customs duties on low-value e-commerce packages](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_3045)
+No. It remains payable even if the goods are not released for free circulation or the declaration is invalidated.
 
-_Are you exporting goods to the EU and willing to properly prepare for the new 2026 new Customs regulations? Set up a free discovery call with an expert from [Trade Duty Refund](https://tradedutyrefund.com/contact-us.html?utm_source=Blog&utm_medium=bottomCallOut&utm_campaign=20251213Article) to find out how duty drawback, returned goods release and trade consulting can help you mitigate [raising costs!](https://tradedutyrefund.com/TDR-cross-border-ecommerce-cost.html)_
+### Does VAT apply to the €2 handling fee?
+
+Yes. The fee forms part of the taxable amount for VAT, except in the specified circumstances in which the IOSS is used.
+
+### Can the €3 duty be recovered?
+
+No, at least until July 2028.
+
+### Until when does the €3 duty apply?
+
+Until 1 July 2028. After that date, standard tariffs apply.
+
+## How Trade Duty Refund can help
+
+TDR helps eCommerce brands recover what can be recovered: duty and VAT on goods that are returned or re-exported. We are one partner for duty drawback in the US, EU and UK, and for Returned Goods Relief in the EU and UK. There is no budget threshold, and success-based fees mean you pay only when recovery succeeds.
+
+[Get your free savings estimate](https://tradedutyrefund.com/make-an-appointment.html?utm_source=Blog&utm_medium=euro3-guide&utm_campaign=20261201), or watch our [webinar on EU import strategies](https://blog.tradedutyrefund.com/the-eus-2026-duty-shift-what-cfos-and-ecommerce-brands-need-to-know-before-july-1/?utm_source=Blog&utm_medium=Blog&utm_campaign=20260701).
+
+## Official sources
+
+- [European Commission: guidance and legal text on the temporary flat fee on low-value imports](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en)
+- [Commission Delegated Regulation (EU) 2026/2152 on the Union handling fee](https://eur-lex.europa.eu/eli/reg_del/2026/2152/oj)
+- [European Commission press release, 2025](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_3045)
+
+*This guide is general information, not tax or customs advice. Confirm the current rules and the treatment of your orders with a qualified customs professional.*
