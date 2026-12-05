@@ -7,12 +7,17 @@ on:
     paths:
       - "_posts/**"
       - "_pages/**"
+      - ".github/workflows/indexnow.yml"
+      - "Gemfile"
+      - "Gemfile.lock"
+      - "scripts/submit-indexnow.rb"
+      - "5b12ffa958b38b167141d7da21023980.txt"
 
 jobs:
   submit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
